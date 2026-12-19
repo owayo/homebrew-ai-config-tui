@@ -1,8 +1,8 @@
 class AiConfigTui < Formula
   desc "Terminal editor for Claude Code and Codex configuration profiles"
   homepage "https://github.com/owayo/ai-config-tui"
-  url "https://github.com/owayo/ai-config-tui/releases/download/v26.11.102/ai-config-tui-aarch64-apple-darwin.tar.gz"
-  sha256 "a728a3aca2d17295339c7e3f08a207c5be6c3624d103e9583a2258127118e4da"
+  url "https://github.com/owayo/ai-config-tui/releases/download/v26.12.100/ai-config-tui-aarch64-apple-darwin.tar.gz"
+  sha256 "8213ea3fac5b78034a392fa1cf2a553c5f9b553d595665b4e264681ee28aac50"
   license "MIT"
 
   depends_on arch: :arm64
